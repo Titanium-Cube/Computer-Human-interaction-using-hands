@@ -1,0 +1,15 @@
+# ignore virtual environment
+minor_proj6/
+
+#ignore project explanation
+prj_explanation.md
+
+#ignore dataset
+dataset/
+
+#ignore proceesed ML files
+hand_landmarker.task
+gesture_model.h5
+
+#ignore screenshots foldr
+screenshots/
